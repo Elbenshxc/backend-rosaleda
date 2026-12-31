@@ -119,3 +119,27 @@ body{background:var(--paper)}
 .public-hero video{display:block;width:100%;height:100%;object-fit:cover;background:#4d362b}
 .public-video-toggle{position:absolute;z-index:2;top:9px;right:9px;min-height:34px;padding:6px 10px;border:1px solid #f1e3d3a0;border-radius:4px;background:#32251ed0;color:#f6e8d8;font:inherit;font-size:.7rem;cursor:pointer}
 .public-video-toggle:focus-visible{outline:2px solid #f7e4cf;outline-offset:2px}
+
+
+/* Acceso: un solo eje centrado, coherente con el rosa y crema de Rosaleda. */
+.login{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:25px;padding:clamp(26px,5vh,58px) 20px;background:#ae7d6b}
+.login>.login-brand{display:flex;align-items:center;justify-content:center;width:auto;min-height:0;padding:0;background:transparent;overflow:visible}
+.login>.login-brand .login-emblem{width:clamp(84px,9vw,116px);background:#f5e5d3}
+.login>.login-main{width:min(100%,390px);display:block;padding:0;min-width:0}
+.login>.login-main .login-box{max-width:none;gap:24px;background:#f8efe5;padding:clamp(25px,4vw,36px) clamp(24px,4vw,34px);border:1px solid #f6e6d3;border-radius:14px;box-shadow:0 10px 36px rgba(67,38,28,.08)}
+.login-heading{text-align:center}
+.login>.login-main .login-box h1{font-family:Rosaleda,Georgia,serif;font-size:clamp(1.8rem,4.2vw,2.05rem);font-weight:400;letter-spacing:0;line-height:1.24;margin:0;color:#503c33}
+.login-heading .sub{margin-top:12px}
+.login>.login-main .login-box form{gap:18px}
+.login-demo-fields{display:grid;gap:18px;border:0;padding:0;margin:0;min-width:0}
+.login-box .field label{font-size:.875rem;font-weight:500;color:#60493e}
+.login-box .field input{height:48px;border-color:#d9c3b3;background:#fffaf5;border-radius:6px}
+.login-box .field input:disabled{background:#f7eee5;opacity:1;color:#77665b;cursor:default}
+.login-box .field input::placeholder{color:#8a786c}
+.login-box .password-wrap button{color:#704b3d}
+.login-box .btn.primary{min-height:48px;border-radius:6px;background:#805647;border-color:#805647;color:#fff7eb;font-weight:550;margin-top:2px}
+.login-box .btn.primary:hover{background:#70493d;border-color:#70493d}
+.login-demo-note{text-align:center;color:#6f594d;font-size:.8125rem;line-height:1.5;margin-top:-4px}
+.login>.login-main .login-link{color:#775447;font-size:.875rem;text-underline-offset:4px}
+@media(max-width:480px){.login{gap:20px;padding:30px 20px}.login>.login-brand .login-emblem{width:90px}.login>.login-main .login-box{gap:20px;padding:27px 24px}.login>.login-main .login-box form,.login-demo-fields{gap:16px}}
+@media(max-height:620px) and (min-width:481px){.login{gap:16px;padding:24px 20px}.login>.login-brand .login-emblem{width:78px}.login>.login-main .login-box{padding:24px 30px;gap:19px}}
