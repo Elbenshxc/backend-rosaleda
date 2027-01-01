@@ -1,7 +1,7 @@
 import {initialCollection,cloneCollection,validateCollection,visibleCount} from './collections-model.mjs';
-import {createCollectionsEditor} from './collections-editor.mjs';
+import {createCollectionsEditor} from './collections-editor.mjs?v=preview-full-1';
 import {initialHome,cloneHome,validateHome} from './home-model.mjs?v=home-media-1';
-import {createHomeEditor} from './home-editor.mjs?v=home-media-1';
+import {createHomeEditor} from './home-editor.mjs?v=preview-full-1';
 'use strict';
 const REVIEW=window.ROSALEDA_REVIEW===true;
 const WEB='https://elbenshxc.github.io/rosaleda-propuestas/propuesta-dos/';
