@@ -264,3 +264,34 @@ html:has(.home-preview-dialog[open]),body:has(.home-preview-dialog[open]){overfl
 
 html:has(.inquiry-dialog[open]),body:has(.inquiry-dialog[open]){overflow:hidden;overscroll-behavior:none}
 @media(max-width:760px){.inquiry-dialog{position:fixed;inset:0 auto auto 0;margin:0;height:100vh;height:100dvh;border:0}}
+
+/* General settings and bilingual FAQ */
+.settings-contact-list,.settings-faq-content,.settings-notification-content{padding:22px;display:grid;gap:18px;min-width:0}
+.settings-contact-card,.settings-faq-card{display:grid;gap:15px;border:1px solid var(--border);border-radius:10px;padding:18px;background:#fffdfb;min-width:0}
+.settings-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px 20px;flex-wrap:wrap}
+.settings-card-top h3{margin:0 0 5px;font-size:1rem}.settings-card-top .sub{margin:0}
+.settings-field{min-width:0;display:flex;flex-direction:column;gap:6px}
+.settings-field>span{font-size:.87rem;font-weight:600;color:var(--ink)}
+.settings-field input,.settings-field textarea{width:100%;min-width:0;box-sizing:border-box;font:inherit}
+.settings-field textarea{resize:vertical;min-height:100px}
+.settings-generated{display:flex;flex-direction:column;gap:5px;font-size:.79rem;color:var(--muted);min-width:0}
+.settings-generated code{font-family:inherit;background:#f5e8df;color:var(--rose-dark);padding:8px 10px;border-radius:6px;overflow-wrap:anywhere}
+.settings-faq-language{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;padding:18px 22px 0}
+.settings-faq-language .help{margin:0}
+.settings-faq-actions{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+.settings-faq-actions>div{display:flex;gap:5px}
+.settings-remove{color:#955a44}.settings-editor #settings-error:empty{display:none}
+.settings-editor #settings-error{margin:0}.settings-notification-content .review-note{margin:0}
+.settings-public-faq{padding:64px 12% 85px;min-height:300px}
+.settings-public-faq h3{font-size:clamp(23px,3vw,32px);font-weight:400;text-align:center;margin:0 0 50px}
+.settings-public-faq details{border-bottom:1px solid #e8cfb985;padding:20px 0;text-align:left}
+.settings-public-faq summary{cursor:pointer;font-size:17px;line-height:1.5}
+.settings-public-faq details p{line-height:1.7;font-size:15px;margin:16px 0 0}
+.settings-public-footer{text-align:center;border-top:1px solid #e8cfb985;padding:32px 12% 50px}
+.settings-public-footer h4{font-weight:400;text-transform:uppercase;letter-spacing:2px;font-size:15px;margin:0 0 24px}
+.settings-public-footer>div{display:flex;justify-content:center;gap:24px;flex-wrap:wrap}
+.settings-public-footer span{display:grid;gap:5px;min-width:0;overflow-wrap:anywhere}
+.settings-public-footer b{font-size:12px;font-weight:400}.settings-public-footer small{font-size:11px}
+.settings-public.phone-preview .settings-public-faq{padding:48px 9% 65px}
+.settings-public.phone-preview .settings-public-footer>div{flex-direction:column;gap:18px}
+@media(max-width:760px){.settings-contact-list,.settings-faq-content,.settings-notification-content{padding:12px;gap:14px}.settings-contact-card,.settings-faq-card{padding:13px}.settings-faq-language{padding:12px 12px 0}.settings-card-top h3{font-size:.94rem}.settings-faq-top{flex-wrap:wrap}.settings-faq-top>.btn{width:100%}.settings-public-faq{padding:40px 7% 65px}.settings-public-faq summary{font-size:15px}.settings-public-faq details p{font-size:13px}}
